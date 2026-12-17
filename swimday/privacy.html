@@ -16,7 +16,7 @@
 <main>
 <h1>Swimday - Beach Guide — Privacy Policy</h1>
 <p class="lead">Swimday - Beach Guide shows beaches near you and what they are like right now: water temperature, weather, waves, the best time to swim and how to get there. It is made by Georgiy Gorokhov, the developer of Sea Temperature. This policy explains what data Swimday uses, where it goes and the choices you have. It covers the iPhone and the Android versions; where they differ, the section says so.</p>
-<p class="meta">Effective 12 December 2026</p>
+<p class="meta">Effective 17 December 2026</p>
 
 <h2>The short version</h2>
 <ul>
@@ -27,6 +27,7 @@
   <li>We use Google Firebase to count how the app is used and to receive crash reports.</li>
   <li>The free version of Swimday shows ads from Google AdMob. Swimday Premium removes them.</li>
   <li>Swimday uses your device's advertising identifier only if you allow it: on iPhone after you choose “Allow” when Swimday asks to track, on Android according to your Ads settings — and in the EU, the UK and Switzerland only after you agree in the privacy choices form. Without it you still see ads, just less personalised ones; nothing in the app is locked.</li>
+  <li>Widgets and Apple Watch update the water and weather for their beach about once an hour, with the same requests as the app — about the beach, not you.</li>
   <li>Premium is bought through the App Store or Google Play. We never see your payment details.</li>
   <li>Swimday does not sell data.</li>
 </ul>
@@ -40,6 +41,8 @@
   <li><a href="#weather">Weather and waves (Open-Meteo)</a></li>
   <li><a href="#maps">Maps and routes</a></li>
   <li><a href="#photos">Photos and links</a></li>
+  <li><a href="#widgets">Widgets and Apple Watch</a></li>
+  <li><a href="#contributions">Photos and edits you send</a></li>
   <li><a href="#firebase">Analytics, crash reports and notifications</a></li>
   <li><a href="#ads">Ads and the advertising identifier</a></li>
   <li><a href="#premium">Premium purchases</a></li>
@@ -87,6 +90,13 @@
 <h2 id="photos">Photos and links</h2>
 <p>Beach photos come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>; your device downloads them from Wikimedia's servers, which receive your IP address (see the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia privacy policy</a>). Links to Wikipedia, OpenStreetMap and data sources open in your browser.</p>
 
+<h2 id="widgets">Widgets and Apple Watch</h2>
+<p>Swimday's widgets (on the Home Screen, the Lock Screen, in StandBy and in Control Center) and the Apple Watch app show the beaches you chose in the app. The app passes them the beach pages and your settings; this stays on your devices.</p>
+<p>So that a widget or the watch shows current numbers even when you don't open Swimday, it refreshes about once an hour by itself: it asks Sea Temperature for the water at its beach and Open-Meteo for the weather and waves there. These are the same requests the app makes (see <a href="#sea">Water temperatures</a> and <a href="#weather">Weather and waves</a>): they contain the beach, not your location. The “Nearby” widget lists beaches near the widget's beach and does not use your location. iOS decides exactly when widgets refresh.</p>
+
+<h2 id="contributions">Photos and edits you send</h2>
+<p>If you send a photo of a beach or suggest a correction, Swimday sends it to the Swimday beach service (our server) together with a random identifier of your installation, the app version and language. The identifier lets the app show you the status of what you sent and lets us limit or block abuse; it is not linked to your name or account. With a photo we receive the credit you entered, if any, and the place and date stored in the photo file: we use them only to check that the photo shows the beach, and every published copy is stripped of them. Until a photo is reviewed only you see it. Photos and suggestions are kept for as long as they are used in Swimday; you can ask us to remove your photo or the data we keep about your contributions at any time (see <a href="#rights">Your choices and rights</a>). The rules for what you send are in the <a href="terms.html#contributions">Terms of Use</a>.</p>
+
 <h2 id="firebase">Analytics, crash reports and notifications</h2>
 <p>Swimday uses <a href="https://firebase.google.com/support/privacy">Google Firebase</a>:</p>
 <ul>
@@ -119,6 +129,7 @@
   <tr><td>OpenFreeMap</td><td>Requested map tiles; IP address</td><td>Map</td></tr>
   <tr><td>Apple Maps (iPhone, Apple Watch)</td><td>The destination only, when you tap “Open in Maps”</td><td>Opens the way in Apple Maps</td></tr>
   <tr><td>Google Maps (Android)</td><td>Your location and the destination, only when you open a route</td><td>Route, travel time</td></tr>
+  <tr><td>Swimday beach service, when you send a photo or an edit</td><td>The photo with its place and date, your credit, the edit; random installation identifier; IP in logs</td><td>Review and publication of what you send</td></tr>
   <tr><td>Wikimedia Commons</td><td>Requested photos; IP address</td><td>Beach photos</td></tr>
   <tr><td>Google Firebase</td><td>App usage, device and app details, crash reports, push token; app instance identifier; advertising identifier only if you allow tracking</td><td>Statistics, fixing crashes, settings, notifications, ad measurement</td></tr>
   <tr><td>Google AdMob</td><td>IP address, device and app details, ad interactions; advertising identifier only if you allow it</td><td>Showing and counting ads in the free version</td></tr>
@@ -149,7 +160,7 @@
 <p>Swimday is not directed to children under 13 and we do not knowingly collect personal data from children. Children should swim only with an adult watching them.</p>
 
 <h2 id="changes">Changes</h2>
-<p>If Swimday starts using data in a new way — for example with accounts — this policy will be updated before that version is released, and the date at the top will change. The update of 10 December 2026 added ads, the advertising identifier with your permission and Premium purchases. The update of 12 December 2026: on iPhone and Apple Watch your location is no longer sent to Apple Maps to calculate a route.</p>
+<p>If Swimday starts using data in a new way — for example with accounts — this policy will be updated before that version is released, and the date at the top will change. The update of 10 December 2026 added ads, the advertising identifier with your permission and Premium purchases. The update of 12 December 2026: on iPhone and Apple Watch your location is no longer sent to Apple Maps to calculate a route. The update of 17 December 2026 describes how widgets and Apple Watch refresh by themselves, and what Swimday sends when you send a photo or an edit.</p>
 
 <h2>Contact</h2>
 <p>Swimday is provided by Georgiy Gorokhov, who is responsible for the processing described here. Questions about privacy: <a href="mailto:gorokhov.gw@gmail.com?subject=Swimday%20privacy">gorokhov.gw@gmail.com</a></p>
