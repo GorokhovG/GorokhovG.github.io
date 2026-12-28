@@ -16,15 +16,16 @@
 <main>
 <h1>Swimday - Beach Guide — Privacy Policy</h1>
 <p class="lead">Swimday - Beach Guide shows beaches near you and what they are like right now: water temperature, weather, waves, the best time to swim and how to get there. It is made by Georgiy Gorokhov, the developer of Sea Temperature. This policy explains what data Swimday uses, where it goes and the choices you have. It covers the iPhone and the Android versions; where they differ, the section says so.</p>
-<p class="meta">Effective 22 December 2026</p>
+<p class="meta">Effective 28 December 2026</p>
 
 <h2>The short version</h2>
 <ul>
   <li>Swimday has no accounts. You don't sign up, and we don't know your name or email unless you write to us.</li>
-  <li>Your saved beaches and settings are stored on your device.</li>
+  <li>Your saved beaches and settings are stored on your device. If you turn on notifications, our server also receives the beach on your Home screen and your saved beaches, so that it can send you notifications about them. When you turn notifications off in Swimday, we delete this.</li>
   <li>Your location is used on your device — to find the nearest beach, show distances and your position on the map. It is not sent to our servers. On iPhone it does not leave the app: distances are measured on the device, and Apple Maps receives only the beach you want to go to. On Android it is sent to Google Maps only when you ask for a route, to calculate it.</li>
   <li>To show a beach, Swimday asks our servers and a few public services about <em>that beach</em> — its information, water temperature, weather and waves. These requests contain the beach, not you.</li>
-  <li>We use Google Firebase to count how the app is used and to receive crash reports.</li>
+  <li>We use Google Firebase to count how the app is used, to receive crash reports and to deliver notifications.</li>
+  <li>Tips, news and Premium offers come as notifications only if you agreed to them. You can turn them off in Swimday's Settings and keep the other notifications.</li>
   <li>The free version of Swimday shows ads from Google AdMob. Swimday Premium removes them.</li>
   <li>Swimday uses your device's advertising identifier only if you allow it: on iPhone after you choose “Allow” when Swimday asks to track, on Android according to your Ads settings — and in the EU, the UK and Switzerland only after you agree in the privacy choices form. Without it you still see ads, just less personalised ones; nothing in the app is locked.</li>
   <li>Widgets and Apple Watch update the water and weather for their beach by themselves at most twice a day, with the same requests as the app — about the beach, not you.</li>
@@ -43,7 +44,8 @@
   <li><a href="#photos">Photos and links</a></li>
   <li><a href="#widgets">Widgets and Apple Watch</a></li>
   <li><a href="#contributions">Photos and edits you send</a></li>
-  <li><a href="#firebase">Analytics, crash reports and notifications</a></li>
+  <li><a href="#notifications">Notifications</a></li>
+  <li><a href="#firebase">Analytics and crash reports</a></li>
   <li><a href="#ads">Ads and the advertising identifier</a></li>
   <li><a href="#premium">Premium purchases</a></li>
   <li><a href="#summary">Overview: who receives what</a></li>
@@ -55,6 +57,7 @@
 
 <h2 id="device">Data stored on your device</h2>
 <p><strong>Saved beaches</strong> — the beaches you keep and their order — and <strong>settings</strong> — theme, units, clock, animations, the beach you looked at last and whether you finished the introduction — are stored in Swimday's storage on your phone. Swimday also keeps a <strong>cache</strong> of recent water temperatures, forecasts, beach pages, photos and map tiles, so beaches open quickly and work with a weak connection.</p>
+<p>If you turn on notifications, a copy of your saved beaches and of the beach on your Home screen is also kept on our server — see <a href="#notifications">Notifications</a>.</p>
 <p>The <strong>offline beach database</strong> — names, places and facts about beaches around the world — is part of the app. Search and the nearest-beach lookup run on it on your device; your searches are not sent anywhere.</p>
 <p>This data is included in your device backup like other app data (iCloud or a computer on iPhone; Android backup to your Google account on Android). Uninstalling Swimday deletes it from the device.</p>
 
@@ -69,7 +72,7 @@
 <p>Swimday does not use your location in the background and does not keep a location history. On iPhone it asks for access “While Using the App”; on Android you can allow precise or approximate location — with approximate location distances and the nearest beach are less exact. You can use Swimday without location access: choose a beach by search or on the map.</p>
 
 <h2 id="beaches">Beach information and the offline database</h2>
-<p>When you open a beach, Swimday asks the Swimday beach service — our server, run by the same developer — for that beach's page: photos, facilities, water quality, lifeguards and other details. The request contains the beach's identifier, the app language, the app version and the platform (iOS or Android). Newer versions of the offline database are downloaded from the same server, on iPhone and Android only over Wi-Fi.</p>
+<p>When you open a beach, Swimday asks the Swimday beach service — our server, run by the same developer — for that beach's page: photos, facilities, water quality, lifeguards and other details. The request contains the beach's identifier, the app language, the app version and the platform (iOS or Android). Notifications use a separate request, described in <a href="#notifications">Notifications</a>. Newer versions of the offline database are downloaded from the same server, on iPhone and Android only over Wi-Fi.</p>
 <p>The server keeps standard logs (such as IP address, time and the requested address) for security and to keep the service running. They are not linked to a person and are not used for advertising.</p>
 
 <h2 id="sea">Water temperatures (Sea Temperature)</h2>
@@ -97,13 +100,30 @@
 <h2 id="contributions">Photos and edits you send</h2>
 <p>If you send a photo of a beach or suggest a correction, Swimday sends it to the Swimday beach service (our server) together with a random identifier of your installation, the app version and language. The identifier lets the app show you the status of what you sent and lets us limit or block abuse; it is not linked to your name or account. With a photo we receive the credit you entered, if any, and the place and date stored in the photo file: we use them only to check that the photo shows the beach, and every published copy is stripped of them. Until a photo is reviewed only you see it. Photos and suggestions are kept for as long as they are used in Swimday; you can ask us to remove your photo or the data we keep about your contributions at any time (see <a href="#rights">Your choices and rights</a>). The rules for what you send are in the <a href="terms.html#contributions">Terms of Use</a>.</p>
 
-<h2 id="firebase">Analytics, crash reports and notifications</h2>
+<h2 id="notifications">Notifications</h2>
+<p>Notifications come only if you allow them. Some are prepared on your device, such as a reminder about a swim window or a trip. Others are sent by the Swimday beach service (our server).</p>
+<p>So that our server can send them, Swimday gives it the following while notifications are on, and updates it when something changes and when you open the app:</p>
+<ul>
+  <li>a random identifier of your installation from Google Firebase, which works as the address for notifications;</li>
+  <li>the beach on your Home screen, your saved beaches, their order, and which of them have notifications turned on;</li>
+  <li>the platform, device model, system version and app version, your language, region setting and time zone;</li>
+  <li>whether you have Premium;</li>
+  <li>whether you agreed to tips and news, and when;</li>
+  <li>the days for which Swimday has already planned a notification on your device, and when the app last contacted our server.</li>
+</ul>
+<p>We use this to send notifications about your beaches in your language and at a suitable time of day, to avoid sending too many, not to invite you to swim where swimming is banned or dangerous currents are expected, and to choose who receives tips, news and Premium offers. We also record which notifications were sent, whether they were opened, and whether notifications were turned off within a day of one.</p>
+<p>This does <strong>not</strong> include your location, name or email, and we do not link it to the identifier used for photos and edits you send.</p>
+<p><strong>Delivery.</strong> Notifications from our server travel through Google (Firebase Cloud Messaging) and, on iPhone, Apple. They receive the address of your installation and the content of the notification, which can include the name of one of your beaches. A picture in a notification is downloaded from our server, which receives your IP address.</p>
+<p><strong>Tips, news and Premium offers</strong> are sent only if you agreed to them. You can turn them off at any time in Swimday → Settings → Tips and news; your other notifications keep working.</p>
+<p><strong>Turning notifications off.</strong> When you turn them off in Swimday → Settings, we delete this data from our server right away; without a connection, the next time you open Swimday online. If you turn them off in iOS or Android settings, we delete it the next time you open Swimday.</p>
+
+<h2 id="firebase">Analytics and crash reports</h2>
 <p>Swimday uses <a href="https://firebase.google.com/support/privacy">Google Firebase</a>:</p>
 <ul>
   <li><strong>Firebase Analytics</strong> — which screens and features are used (for example that a beach was opened or saved, the map or a filter was used), device model, OS version, app version, app language and country. It may include which beach or place was opened, but not your location. If you allow tracking (see <a href="#ads">Ads and the advertising identifier</a>), Firebase Analytics also receives your device's advertising identifier and may share measurement data with Google's advertising services (Google Ads and AdMob), to measure which ads bring people to Swimday and to show more relevant ads. If you don't allow it, these advertising signals are switched off.</li>
   <li><strong>Firebase Crashlytics</strong> — crash reports with technical details (device, OS, the code that failed) so bugs can be fixed.</li>
   <li><strong>Firebase Remote Config</strong> — downloads app settings so features can be adjusted without an update.</li>
-  <li><strong>Firebase Cloud Messaging</strong> — if Swimday offers notifications (for example about the water at your saved beaches or app news), it delivers them. For this the app registers a push token for your device. Notifications only appear if you allow them, and you can turn them off at any time in iOS Settings → Notifications → Swimday, or in Android Settings → Apps → Swimday → Notifications.</li>
+  <li><strong>Firebase Cloud Messaging</strong> — delivers notifications from our server, only if you allow notifications (see <a href="#notifications">Notifications</a>). Firebase Analytics may count notifications that were received or opened.</li>
 </ul>
 <p>Firebase links this data to a random app instance identifier, not to your name or account. Google processes it on our behalf as described in Firebase's privacy information, which includes servers outside your country, such as in the United States.</p>
 
@@ -130,8 +150,10 @@
   <tr><td>Apple Maps (iPhone, Apple Watch)</td><td>The destination only, when you tap “Open in Maps”</td><td>Opens the way in Apple Maps</td></tr>
   <tr><td>Google Maps (Android)</td><td>Your location and the destination, only when you open a route</td><td>Route, travel time</td></tr>
   <tr><td>Swimday beach service, when you send a photo or an edit</td><td>The photo with its place and date, your credit, the edit; random installation identifier; IP in logs</td><td>Review and publication of what you send</td></tr>
+  <tr><td>Swimday beach service, when notifications are on</td><td>Installation identifier from Firebase, your Home and saved beaches, device model, system and app version, language, region, time zone, Premium, your choice about tips and news, notifications sent and opened; IP in logs</td><td>Notifications</td></tr>
+  <tr><td>Apple (iPhone), when our server sends a notification</td><td>The address of your device for notifications and the content of the notification</td><td>Delivering notifications</td></tr>
   <tr><td>Wikimedia Commons</td><td>Requested photos; IP address</td><td>Beach photos</td></tr>
-  <tr><td>Google Firebase</td><td>App usage, device and app details, crash reports, push token; app instance identifier; advertising identifier only if you allow tracking</td><td>Statistics, fixing crashes, settings, notifications, ad measurement</td></tr>
+  <tr><td>Google Firebase</td><td>App usage, device and app details, crash reports, the address for notifications and the content of notifications our server sends; app instance identifier; advertising identifier only if you allow tracking</td><td>Statistics, fixing crashes, settings, notifications, ad measurement</td></tr>
   <tr><td>Google AdMob</td><td>IP address, device and app details, ad interactions; advertising identifier only if you allow it</td><td>Showing and counting ads in the free version</td></tr>
   <tr><td>Apple App Store / Google Play</td><td>Your purchase, handled under your Apple Account or Google account</td><td>Premium</td></tr>
 </table>
@@ -141,18 +163,20 @@
 <h2 id="retention">How long data is kept</h2>
 <ul>
   <li><strong>Saved beaches, settings and the cache</strong> stay on your device until you delete them or uninstall Swimday (copies in your device backup follow your backup settings).</li>
+  <li><strong>Data for notifications</strong> on our server is deleted when you turn notifications off (see <a href="#notifications">Notifications</a>). If you uninstall Swimday, we delete it when Firebase tells us that the app is gone, and in any case after 180 days without opening the app. We then keep only statistics about the notifications we sent, without the address of your installation.</li>
   <li><strong>The Sea Temperature identifier</strong> stays on your device until you uninstall Swimday.</li>
   <li><strong>Server logs</strong> of the Swimday beach service and Sea Temperature are kept only as long as needed for security and operation, normally no longer than 90 days.</li>
-  <li><strong>Firebase</strong> keeps Analytics data for at most 14 months and Crashlytics crash reports for 90 days; push tokens expire when the app is uninstalled or the token is no longer used.</li>
+  <li><strong>Firebase</strong> keeps Analytics data for at most 14 months and Crashlytics crash reports for 90 days; installation identifiers are kept until they are deleted, and are then removed from Google's systems within 180 days.</li>
   <li><strong>Google AdMob</strong> keeps ad data according to Google's retention policies (see <a href="https://policies.google.com/technologies/retention">How Google retains data</a>).</li>
 </ul>
 
 <h2 id="rights">Your choices and rights</h2>
 <ul>
-  <li>Location and notifications can be turned off at any time in iOS Settings → Privacy &amp; Security → Location Services → Swimday, or in Android Settings → Apps → Swimday → Permissions.</li>
+  <li>Location can be turned off at any time in iOS Settings → Privacy &amp; Security → Location Services → Swimday, or in Android Settings → Apps → Swimday → Permissions.</li>
+  <li>Notifications: turn all of them off in Swimday → Settings → Notifications, or in iOS Settings → Notifications → Swimday, or in Android Settings → Apps → Swimday → Notifications. To stop only tips, news and Premium offers, use Swimday → Settings → Tips and news.</li>
   <li>Tracking and personalised ads: iOS Settings → Privacy &amp; Security → Tracking; Android Settings → Privacy → Ads; in the EU, the UK and Switzerland also Swimday → Settings → Privacy choices for ads (see <a href="#ads">Ads and the advertising identifier</a>).</li>
   <li>You can remove beaches from Saved in the app. Uninstalling Swimday removes everything Swimday stored on that device.</li>
-  <li>Swimday uses your location on the basis of your permission, and the advertising identifier and personalised ads on the basis of your consent, which you can withdraw at any time as described above; the other processing described here is based on our legitimate interest in providing the beach information you ask for, keeping the services secure and fixing and improving the app.</li>
+  <li>Swimday uses your location and sends notifications on the basis of your permission, and sends tips, news and Premium offers, uses the advertising identifier and shows personalised ads on the basis of your consent. You can withdraw both at any time as described above. The other processing described here is based on our legitimate interest in providing the beach information you ask for, keeping the services secure and fixing and improving the app.</li>
   <li>Depending on where you live (for example under the GDPR in the EU and the UK) you have the right to access, correct or delete personal data, to restrict or object to processing and to complain to your data protection authority. Because Swimday has no accounts, most data never reaches us in a form linked to you. For anything held by our servers, Sea Temperature or Firebase (for example your random identifier or analytics data), write to us and we will help.</li>
 </ul>
 
@@ -160,7 +184,7 @@
 <p>Swimday is not directed to children under 13 and we do not knowingly collect personal data from children. Children should swim only with an adult watching them.</p>
 
 <h2 id="changes">Changes</h2>
-<p>If Swimday starts using data in a new way — for example with accounts — this policy will be updated before that version is released, and the date at the top will change. The update of 10 December 2026 added ads, the advertising identifier with your permission and Premium purchases. The update of 12 December 2026: on iPhone and Apple Watch your location is no longer sent to Apple Maps to calculate a route. The update of 17 December 2026 describes how widgets and Apple Watch refresh by themselves, and what Swimday sends when you send a photo or an edit. The update of 22 December 2026: widgets and Apple Watch now refresh by themselves at most twice a day.</p>
+<p>If Swimday starts using data in a new way — for example with accounts — this policy will be updated before that version is released, and the date at the top will change. The update of 10 December 2026 added ads, the advertising identifier with your permission and Premium purchases. The update of 12 December 2026: on iPhone and Apple Watch your location is no longer sent to Apple Maps to calculate a route. The update of 17 December 2026 describes how widgets and Apple Watch refresh by themselves, and what Swimday sends when you send a photo or an edit. The update of 22 December 2026: widgets and Apple Watch now refresh by themselves at most twice a day. The update of 28 December 2026: if you turn on notifications, our server receives your Home and saved beaches to send them, and tips, news and Premium offers come only with your consent.</p>
 
 <h2>Contact</h2>
 <p>Swimday is provided by Georgiy Gorokhov, who is responsible for the processing described here. Questions about privacy: <a href="mailto:gorokhov.gw@gmail.com?subject=Swimday%20privacy">gorokhov.gw@gmail.com</a></p>
